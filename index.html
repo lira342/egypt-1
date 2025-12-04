@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Book Cover Showcase</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Poppins', sans-serif;
+            background: #f5f5f5;
+            overflow-x: hidden;
+        }
+
+        /* Hero Section */
+        .hero {
+            height: 100vh;
+            background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url('https://images.unsplash.com/photo-1524995997946-a1c2e315a42f') center/cover no-repeat;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            color: white;
+            animation: fadeIn 2s ease-in-out;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+
+        h1 {
+            font-size: 4rem;
+            margin: 0;
+            animation: slideUp 1.5s ease;
+        }
+
+        @keyframes slideUp {
+            from {
+                opacity: 0;
+                transform: translateY(40px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        p.subtitle {
+            font-size: 1.2rem;
+            margin-top: 10px;
+            opacity: 0;
+            animation: fadeIn 3s ease forwards;
+            animation-delay: 1s;
+        }
+
+        .book-container {
+            display: flex;
+            justify-content: center;
+            margin-top: 40px;
+            animation: float 4s infinite ease-in-out;
+        }
+
+        @keyframes float {
+            0% { transform: translateY(0); }
+            50% { transform: translateY(-15px); }
+            100% { transform: translateY(0); }
+        }
+
+        .book {
+            width: 280px;
+            height: 420px;
+            background: white;
+            border-radius: 12px;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.2);
+            background-size: cover;
+            background-position: center;
+        }
+
+        /* About Book */
+        .section {
+            padding: 80px 10%;
+            text-align: center;
+        }
+
+        .section h2 {
+            font-size: 2.8rem;
+            margin-bottom: 20px;
+        }
+
+        .section p {
+            max-width: 800px;
+            margin: auto;
+            font-size: 1.1rem;
+            line-height: 1.8;
+            color: #444;
+        }
+
+        /* Button */
+        .btn {
+            display: inline-block;
+            margin-top: 30px;
+            padding: 14px 32px;
+            background: black;
+            color: white;
+            border-radius: 30px;
+            font-size: 1rem;
+            letter-spacing: 1px;
+            text-decoration: none;
+            transition: 0.3s;
+        }
+
+        .btn:hover {
+            background: #444;
+        }
+
+        /* Footer */
+        footer {
+            padding: 20px;
+            text-align: center;
+            background: #111;
+            color: white;
+            margin-top: 50px;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="hero">
+        <h1>THE AWAKENING</h1>
+        <p class="subtitle">A Journey Into Mystery and Power</p>
+
+        <div class="book-container">
+            <div class="book" style="background-image: url('https://images.unsplash.com/photo-1544716278-ca5e3f4abd8c');"></div>
+        </div>
+    </div>
+
+    <section class="section">
+        <h2>About the Book</h2>
+        <p>
+            "The Awakening" is a gripping tale that follows the transformation of a young seeker discovering secrets hidden in ancient realms. As the boundary between dreams and reality fades, destinies collide in a world where power, mystery, and fate intertwine.
+        </p>
+        <a class="btn" href="#">Get Your Copy</a>
+    </section>
+
+    <footer>
+        © 2025 The Awakening — All Rights Reserved
+    </footer>
+</body>
+</html>
